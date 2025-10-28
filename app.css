@@ -1,0 +1,24 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+app-navbar {
+  height: 60px; /* adjust based on your actual navbar height */
+}
+
+app-footer {
+  height: 60px; /* adjust based on your actual footer height */
+}
+
+.container {
+  flex: 1;
+  overflow: auto; /* optional: adds scroll if content overflows */
+  padding: 16px;   /* optional spacing */
+}

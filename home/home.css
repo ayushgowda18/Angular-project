@@ -1,0 +1,102 @@
+/* General container styling for all sections */
+section {
+  width: 100%;
+  padding: 20px 40px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  background-color: #fff;
+  /* Optional vertical spacing between sections */
+  margin: 40px 0;
+}
+
+/* Hero Section */
+.hero {
+  width: 100%;
+  text-align: center;
+  background: linear-gradient(135deg, #003366 0%, #00509e 100%);
+  color: white;
+  padding: 60px 30px;
+  margin-bottom: 0;
+  border-radius: 0;
+}
+
+.hero h1 {
+  font-size: 2.8em;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.hero p {
+  font-size: 1.3em;
+  font-weight: 300;
+  letter-spacing: 0.03em;
+}
+
+/* What We Do Section */
+.what-we-do h2 {
+  color: #003366;
+  font-size: 2em;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.what-we-do p {
+  font-size: 1.15em;
+  line-height: 1.6;
+}
+
+/* Services Section */
+.services h2 {
+  color: #003366;
+  font-size: 2em;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.services ul {
+  list-style-type: disc;
+  padding-left: 25px;
+  font-size: 1.15em;
+  line-height: 1.7;
+}
+
+.services ul li {
+  margin-bottom: 12px;
+}
+
+/* About Us Section */
+.about-us h2 {
+  color: #003366;
+  font-size: 2em;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.about-us p {
+  font-size: 1.15em;
+  line-height: 1.6;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  section {
+    padding: 15px 20px;
+  }
+
+  .hero h1 {
+    font-size: 2em;
+  }
+
+  .hero p,
+  .what-we-do p,
+  .services ul,
+  .about-us p {
+    font-size: 1em;
+  }
+
+  .what-we-do h2,
+  .services h2,
+  .about-us h2 {
+    font-size: 1.5em;
+  }
+}

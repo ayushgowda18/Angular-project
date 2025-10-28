@@ -1,0 +1,98 @@
+<div class="container">
+  <h2>Employee Management</h2>
+
+  <div class="main-content">
+    <!-- Employee List (Left) -->
+    <div class="employee-list">
+      <h3>All Employees</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Salary</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let emp of employees">
+            <td>{{ emp.id }}</td>
+            <td>{{ emp.name }}</td>
+            <td>{{ emp.email }}</td>
+            <td>{{ emp.phone }}</td>
+            <td>{{ emp.salary }}</td>
+            <td>
+              <button class="edit-btn" (click)="onEditClick(emp)">✏️</button>
+              <button class="delete-btn" (click)="onDelete(emp.id)">🗑️</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Right Panel: Add/Edit Form + Button -->
+    <div class="right-panel">
+      <div class="add-employee-btn">
+        <button (click)="toggleForm()">
+          {{ showAddForm ? 'Cancel' : 'Add Employee' }}
+        </button>
+      </div>
+
+      <div class="form-container" *ngIf="showAddForm">
+        <h3>Add New Employee</h3>
+        <form (ngSubmit)="onAdd()">
+          <div>
+            <label for="name">Name:</label>
+            <input type="text" id="name" [(ngModel)]="name" name="name" required />
+          </div>
+          <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" [(ngModel)]="email" name="email" required />
+          </div>
+          <div>
+            <label for="phone">Phone:</label>
+            <input type="text" id="phone" [(ngModel)]="phone" name="phone" required />
+          </div>
+          <div>
+            <label for="salary">Salary:</label>
+            <input type="number" id="salary" [(ngModel)]="salary" name="salary" required />
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="submit-btn">Add Employee</button>
+            <button type="button" class="reset-btn" (click)="resetForm()">Reset</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="form-container" *ngIf="showEditForm">
+        <h3>Edit Employee</h3>
+        <form (ngSubmit)="onUpdate()">
+          <div>
+            <label for="edit-name">Name:</label>
+            <input type="text" id="edit-name" [(ngModel)]="editEmployee.name" name="editName" required />
+          </div>
+          <div>
+            <label for="edit-email">Email:</label>
+            <input type="email" id="edit-email" [(ngModel)]="editEmployee.email" name="editEmail" required />
+          </div>
+          <div>
+            <label for="edit-phone">Phone:</label>
+            <input type="text" id="edit-phone" [(ngModel)]="editEmployee.phone" name="editPhone" required />
+          </div>
+          <div>
+            <label for="edit-salary">Salary:</label>
+            <input type="number" id="edit-salary" [(ngModel)]="editEmployee.salary" name="editSalary" required />
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="submit-btn">Update</button>
+            <button type="button" class="cancel-btn" (click)="onCancleEdit()">Cancel</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+

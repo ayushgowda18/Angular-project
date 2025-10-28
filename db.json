@@ -1,0 +1,41 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "ayush",
+      "password": "ayush"
+    },
+    {
+      "id": "2",
+      "username": "admin",
+      "password": "admin123"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "pen",
+      "price": 10
+    },
+    {
+      "id": "2",
+      "name": "notebook",
+      "price": 50
+    },
+    {
+      "id": "3",
+      "name": "apple",
+      "price": 10
+    },
+    {
+      "id": 4,
+      "name": "pc",
+      "price": 25000
+    },
+    {
+      "id": 5,
+      "name": "apples",
+      "price": 100
+    }
+  ]
+}

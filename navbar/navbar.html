@@ -1,0 +1,15 @@
+<header>
+  <h2 class="logo">Carelon global solutions</h2>
+
+  <!-- Hamburger Icon -->
+  <div class="menu-toggle" (click)="toggleNavbar()">&#9776;</div>
+
+  <nav  [class.active]="navbarOpen" class="navbar" id="navbar">
+    <a routerLink="/home" routerLinkActive="active">Home</a>
+    <a routerLink="/about" routerLinkActive="active">About</a>
+    <a routerLink="/contactUs" routerLinkActive="active">Contact Us</a>
+    <a routerLink="/product">Products</a>
+    <a routerLink="/employees">Employees</a>
+    <button (click)="logOut()" class="btn">Logout</button>
+  </nav>
+</header>
